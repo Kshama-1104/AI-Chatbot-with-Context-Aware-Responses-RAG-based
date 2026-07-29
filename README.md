@@ -184,17 +184,8 @@ Possible improvements for the system:
 - Streaming responses  
 - Agentic RAG (Planner–Retriever–Verifier)  
 - Chat export functionality  
-- Deployment on cloud platforms  
-
----
-
-# 👨‍💻 Author
-
-**Gagandeep Singh**  
-
-Computer Science Student  
-Interested in Artificial Intelligence, LLMs, and System Design.
-
+- Deployment on cloud platforms
+  
 ---
 
 # ⭐ Support
